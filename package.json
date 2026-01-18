@@ -35,7 +35,7 @@
         "mocha": "^10.2.0",
         "typescript": "^5.2.2",
         "vue": "^3.3.4",
-        "jsdom": "^22.1.0"
+        "jsdom": "^27.4.0"
     },
     "dependencies": {
         "esbuild": "^0.19.2",
