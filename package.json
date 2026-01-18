@@ -11,7 +11,7 @@
         "build": "pnpm install && tsc"
     },
     "devDependencies": {
-        "@types/chai": "^4.3.5",
+        "@types/chai": "^5.2.3",
         "@types/fancybox": "^3.5.3",
         "@types/hexo": "^3.8.8",
         "@types/jquery": "^3.5.17",
